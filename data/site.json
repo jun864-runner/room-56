@@ -1,0 +1,72 @@
+{
+  "mark": "56",
+  "kicker": "作战手册 · 第三梯队 04",
+  "title": "第56号教室的奇迹 · 作战手册",
+  "subtitle": "Rafe Esquith · 根据地样板 / 信任无惧 / 阅读仪式",
+  "description": "《第56号教室的奇迹》实战拆书：给一人多岗英语老师与二娃妈妈的根据地样板。只学信任、规则讲为什么与固定阅读仪式，不抄超长工时。",
+  "color": "#8a6a45",
+  "stats": [
+    "5 张作战页",
+    "信任 / 六级 / 阅读仪式",
+    "Markdown + HTML + Mermaid",
+    "只抄文化不抄工时"
+  ],
+  "hero": {
+    "eyebrow": "根据地样板 · 只抄文化，不抄工时",
+    "title": "先建信任与阅读仪式，再谈提分",
+    "lead": "《第56号教室的奇迹》实战拆书——给一人多岗英语老师与二娃妈妈的根据地样板。取信任、规则讲为什么与固定阅读，不抄全天泡班。",
+    "primary": {
+      "label": "先看一页作战手册",
+      "href": "#/page/content/00-manual.md"
+    },
+    "secondary": {
+      "label": "复制根据地样板卡",
+      "href": "#/page/content/02-base-cards.md"
+    },
+    "cardTag": "根据地样板",
+    "cardTitle": "信任 + 固定仪式",
+    "cardDesc": "不靠恐吓与贴纸维持秩序，把阅读变成每天 10 分钟的喜欢；一人多岗只抄能长期做的那一小条。",
+    "points": [
+      "信任无惧",
+      "六级阶梯",
+      "阅读仪式"
+    ]
+  },
+  "cards": [
+    {
+      "kicker": "先读这张 · 800–1200 字",
+      "title": "一页作战手册（1–7 全）",
+      "desc": "定位、信任与六级、阅读三问、4 条招式与避坑。",
+      "href": "content/00-manual.md"
+    },
+    {
+      "kicker": "看图速记 · 3 张图",
+      "title": "根据地样板作战图",
+      "desc": "六级阶梯、抄文化不抄工时、阅读三问。",
+      "href": "content/01-diagrams.md"
+    },
+    {
+      "kicker": "直接抄 · 复制即用",
+      "title": "根据地样板卡",
+      "desc": "阅读仪式、课堂开场、家长公约、四条线话术。",
+      "href": "content/02-base-cards.md"
+    },
+    {
+      "kicker": "三条战线 · 文化剧本",
+      "title": "内线/课堂/经营文化剧本",
+      "desc": "固定阅读、先稳信任、公约稳预期。",
+      "href": "content/03-combo.md"
+    },
+    {
+      "kicker": "安心核对 · 不虚构",
+      "title": "来源与原文核对",
+      "desc": "英文原版版本、Ch.2/Ch.3 要点与不抄工时边界。",
+      "href": "content/04-source.md"
+    }
+  ],
+  "mermaid": "flowchart LR\n  A[\"信任无惧\"] --> B[\"规则讲为什么\"]\n  B --> C[\"每天10分钟阅读仪式\"]\n  C --> D[\"长期稳定<br/>不抄超长工时\"]",
+  "homeNote": "<strong>使用顺序：</strong>先抄 <a href=\"#/page/content/02-base-cards.md\">根据地样板卡</a>，把阅读改成「你挑书、我只陪听」；<a href=\"#/page/content/04-source.md\">边界页</a>写明不抄全天在校与莎剧项目，电量仍按 <a href=\"https://jun864-runner.github.io/energy-management/\">第 4 本</a>守住。",
+  "sidebarFoot": "根据地样板 · 第 13 本<br>原书仅本地保留，不入库",
+  "footer": "拆书作战手册 · 《第56号教室的奇迹》 · 仅供个人实战参考 · <a href=\"#/all\">全部页面</a>",
+  "defaultPage": ""
+}
